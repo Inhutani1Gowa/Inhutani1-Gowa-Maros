@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PT. Inhutani I Unit Gowa Maros - RKTPH 2026</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Roboto, sans-serif; }
+        :root { --hijauUtama: #0F5132; --hijauSekunder: #2E8B57; --putih: #ffffff; --abuMuda: #f8f9fa; --teksUtama: #2d3436; --batas: #dee2e6; }
+        body { color: var(--teksUtama); line-height: 1.7; background: #fff; }
+
+        /* Header */
+        .header {
+            background: linear-gradient(rgba(15,81,50,0.92), rgba(15,81,50,0.92)), url('') center/cover;
+            color: var(--putih);
+            padding: 3.5rem 1.5rem;
+            text-align: center;
+        }
+        .header h1 { font-size: 2rem; margin-bottom: 0.8rem; font-weight: 700; }
+        .header p { font-size: 1.05rem; max-width: 900px; margin: 0.3rem auto; opacity: 0.95; }
+
+        /* Navigasi */
+        .navigasi {
+            background: var(--hijauUtama);
+            padding: 1rem;
+            position: sticky;
+            top: 0;
+            z-index: 999;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .navigasi ul {
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1.5rem;
+        }
+        .navigasi a {
+            color: var(--putih);
+            text-decoration: none;
+            font-weight: 500;
+            padding: 0.5rem;
+            border-radius: 4px;
+            transition: background 0.3s;
+        }
+        .navigasi a:hover { background: rgba(255,255,255,0.15); }
+
+        /* Konten */
+        .konten {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2.5rem 1.5rem;
+        }
+        .bagian { margin-bottom: 3rem; }
+        .bagian h2 {
+            color: var(--hijauUtama);
+            margin-bottom: 1.5rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 3px solid var(--hijauSekunder);
+            font-size: 1.5rem;
+        }
+        .kartu {
+            background: var(--abuMuda);
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin-bottom: 1rem;
+            border-left: 4px solid var(--hijauSekunder);
+        }
+        .kartu p { margin: 0.5rem 0; }
+        .kartu strong { color: var(--hijauUtama); }
+
+        /* Tabel */
+        .tabel {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1.2rem 0;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+        .tabel th, .tabel td {
+            border: 1px solid var(--batas);
+            padding: 1rem;
+            text-align: left;
+        }
+        .tabel th {
+            background: var(--hijauUtama);
+            color: var(--putih);
+            font-weight: 600;
+        }
+        .tabel tr:nth-child(even) { background: #f8f9fa; }
+
+        /* Footer */
+        .footer {
+            background: var(--hijauUtama);
+            color: var(--putih);
+            text-align: center;
+            padding: 2rem;
+            margin-top: 2rem;
+        }
+
+        /* Responsif HP */
+        @media (max-width: 768px) {
+            .header h1 { font-size: 1.5rem; }
+            .navigasi ul { gap: 0.8rem; font-size: 0.9rem; }
+            .tabel { display: block; overflow-x: auto; }
+            .tabel th, .tabel td { padding: 0.7rem; }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <h1>PT. INHUTANI I UNIT GOWA MAROS</h1>
+        <p>Rencana Kerja Tahunan Pemanfaatan Hutan (RKTPH) Tahun 2026</p>
+        <p>Areal Kerja: KPH Jeneberang I, Kabupaten Gowa & Maros, Sulawesi Selatan | Luas: 8.583,00 Ha</p>
+    </header>
+
+    <!-- Navigasi -->
+    <nav class="navigasi">
+        <ul>
+            <li><a href="#identitas">Identitas</a></li>
+            <li><a href="#perizinan">Perizinan</a></li>
+            <li><a href="#rencana">Rencana 2026</a></li>
+            <li><a href="#realisasi">Realisasi 2025</a></li>
+            <li><a href="#kontak">Kontak</a></li>
+        </ul>
+    </nav>
+
+    <!-- Konten Utama -->
+    <main class="konten">
+        <!-- Bagian Identitas -->
+        <section id="identitas" class="bagian">
+            <h2>Identitas Perusahaan</h2>
+            <div class="kartu">
+                <p><strong>Nama Perusahaan:</strong> PT. INHUTANI I UNIT GOWA MAROS</p>
+                <p><strong>Jenis Kegiatan Utama:</strong> Pemanfaatan Hutan Tanaman, Pemanfaatan Jasa Lingkungan, Pemanfaatan Hasil Hutan Bukan Kayu</p>
+                <p><strong>Alamat Kantor:</strong> Jl. KH. Ahmad Dahlan No. 69, Kebayoran Baru, Jakarta Selatan</p>
+                <p><strong>Email:</strong> inhutani1.direksi@inhutani1.co.id</p>
+                <p><strong>Telepon:</strong> (021) 7200402</p>
+                <p><strong>Direktur Utama:</strong> Oman Suherman</p>
+                <p><strong>Kepemilikan Saham:</strong> Perum Perhutani 100%</p>
+            </div>
+        </section>
+
+        <!-- Bagian Perizinan -->
+        <section id="perizinan" class="bagian">
+            <h2>Dasar Perizinan & Pengesahan</h2>
+            <div class="kartu">
+                <p><strong>Perizinan Berusaha Pemanfaatan Hutan (PBPH):</strong> SK.727/MENLHK/SETJEN/HPL.2/7/2022 tanggal 15 Juli 2022</p>
+                <p><strong>Persetujuan Rencana Kerja Usaha Pemanfaatan Hutan (RKUPH):</strong> SK.12744/MenLHK-PHL/PUPH/HPL.1/11/2023 tanggal 21 November 2023 (Periode 2022–2031)</p>
+                <p><strong>Masa Berlaku Izin:</strong> Sampai dengan 27 Agustus 2081</p>
+                <p><strong>Persetujuan RKTPH 2026:</strong> Keputusan Direktur Utama Nomor 1248/XII/Inhutani/2025 tanggal 31 Desember 2025</p>
+                <p><strong>Dasar Hukum:</strong> Sesuai Peraturan Menteri LHK No. 8 Tahun 2021 dan peraturan terkait lainnya</p>
+            </div>
+        </section>
+
+        <!-- Bagian Rencana 2026 -->
+        <section id="rencana" class="bagian">
+            <h2>Rencana Kegiatan Tahun 2026</h2>
+            <table class="tabel">
+                <thead>
+                    <tr>
+                        <th>Bidang Kegiatan</th>
+                        <th>Target Rencana</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Pengembangan Hutan Tanaman</td>
+                        <td>Penyiapan lahan & penanaman jenis Jati seluas 150,39 Ha</td>
+                    </tr>
+                    <tr>
+                        <td>Pemanfaatan Hasil Hutan Bukan Kayu</td>
+                        <td>Pemanenan Getah sebanyak 200,64 Ton</td>
+                    </tr>
+                    <tr>
+                        <td>Pemasangan Tanda Batas Kawasan Lindung</td>
+                        <td>Sempadan Sungai 7 km, KPPN 5 km, Sempadan Mata Air 1,01 km, Kawasan Lindung Lainnya 5 km</td>
+                    </tr>
+                    <tr>
+                        <td>Perlindungan & Pengamanan Hutan</td>
+                        <td>Pembuatan embung 1 buah, menara pengawas 1 unit, papan peringatan 10 buah, patroli rutin 12 kali/tahun</td>
+                    </tr>
+                    <tr>
+                        <td>Pemberdayaan Masyarakat Sekitar</td>
+                        <td>Membina 5 desa: Belapunranga, Bontokassi, Borisallo, Belabori, Manuju (Total 135 Kepala Keluarga)</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Bagian Realisasi 2025 -->
+        <section id="realisasi" class="bagian">
+            <h2>Realisasi Kegiatan Tahun 2025</h2>
+            <table class="tabel">
+                <thead>
+                    <tr>
+                        <th>Jenis Kegiatan</th>
+                        <th>Rencana</th>
+                        <th>Realisasi</th>
+                        <th>Persentase</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Pemasangan Papan Peringatan Hutan</td>
+                        <td>5 Buah</td>
+                        <td>18 Buah</td>
+                        <td>360%</td>
+                    </tr>
+                    <tr>
+                        <td>Patroli Pengamanan Hutan</td>
+                        <td>12 Kali</td>
+                        <td>36 Kali</td>
+                        <td>300%</td>
+                    </tr>
+                    <tr>
+                        <td>Pengembangan Sarana Prasarana Sosial</td>
+                        <td>1 Paket</td>
+                        <td>2 Paket</td>
+                        <td>200%</td>
+                    </tr>
+                    <tr>
+                        <td>Pemantauan Lingkungan & Satwa Liar</td>
+                        <td>2 Kali</td>
+                        <td>2 Kali</td>
+                        <td>100%</td>
+                    </tr>
+                    <tr>
+                        <td>Pemanenan Getah</td>
+                        <td>200,64 Ton</td>
+                        <td>8,02 Ton</td>
+                        <td>4%</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Bagian Kontak -->
+        <section id="kontak" class="bagian">
+            <h2>Informasi Lebih Lanjut</h2>
+            <div class="kartu">
+                <p>Seluruh rencana dan pelaksanaan kegiatan di atas mengacu pada dokumen RKTPH Tahun 2026 PT. Inhutani I Unit Gowa Maros serta peraturan perundang-undangan yang berlaku di bidang kehutanan Indonesia.</p>
+                <p>Untuk keperluan koordinasi atau informasi resmi, silakan menghubungi alamat kantor yang tertera di bagian identitas perusahaan.</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 PT. INHUTANI I UNIT GOWA MAROS - Hak Cipta Dilindungi Undang-Undang</p>
+    </footer>
+</body>
+</html>
